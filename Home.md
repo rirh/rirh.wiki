@@ -2,7 +2,16 @@
 
 ## 📚 目录导航
 
-### � 想法
+### VPS & 运维
+
+- [初始化设置VPS](/rirh/rirh/wiki/初始化设置VPS) 
+- [k3s指南](/rirh/rirh/wiki/K3s指南) 
+- [k8s指南](/rirh/rirh/wiki/K8s指南) 
+- [Linux指南](/rirh/rirh/wiki/Liunx常用命令)
+- [SSH配置指南](/rirh/rirh/wiki/ssh)
+
+### 想法
+
 - [命令行工具文档化](/rirh/rirh/wiki/command)
 - [TOTP在线生成器](/rirh/rirh/wiki/totp)
 - [Excel可视化工具](/rirh/rirh/wiki/excelchart)
@@ -77,9 +86,7 @@
 - [前端工程化指南](/rirh/rirh/wiki/前端工程化指南)
 - [npm插件开发指南](/rirh/rirh/wiki/插件开发指南)
 - [TypeScript指南](/rirh/rirh/wiki/TyepScript指南)
-- [Linux指南](/rirh/rirh/wiki/Liunx常用命令)
 - [Https配置指南](/rirh/rirh/wiki/cert)
-- [SSH配置指南](/rirh/rirh/wiki/ssh)
 - [git和github指南](/rirh/rirh/wiki/git & github 指南)
 - [Nginx指南](/rirh/rirh/wiki/nginx)
 - [Docker指南](/rirh/rirh/wiki/Docker指南)
@@ -92,7 +99,6 @@
 - [深色模式指南](/rirh/rirh/wiki/深色模式指南)
 - [取色器API](/rirh/rirh/wiki/取色器)
 - [Vue CLI打包优化指南](/rirh/rirh/wiki/vue-cli打包体积优化)
-- [Kubectl K3s使用笔记](/rirh/rirh/wiki/k3s使用指南)
 
 ### 📚 代码规范
 - [JS不优雅教程](/rirh/rirh/wiki/js不优雅教程)
